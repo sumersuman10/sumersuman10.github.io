@@ -4,7 +4,7 @@ backend:
   branch: main
   # Replace this with the HTTPS URL of your deployed Cloudflare Worker.
   # Example format: https://sumer-decap-oauth.YOUR-ACCOUNT.workers.dev
-  base_url: https://REPLACE-WITH-YOUR-WORKER-URL
+  base_url: https://decap-proxy.sumer-suman10.workers.dev
   auth_endpoint: /auth
 
 site_url: https://sumersuman10.github.io
