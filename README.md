@@ -1,19 +1,56 @@
-# Sumer Suman — Senior QA Engineer Portfolio
+# Sumer Suman – Senior QA Engineer Portfolio
 
-A responsive, single-page portfolio inspired by the supplied dark glassmorphism reference. It includes your resume PDF and links to your actual GitHub profile and Playwright + TypeScript project.
+A static, responsive portfolio designed for GitHub Pages.
 
-## Included files
-- `index.html` — portfolio landing page
-- `Sumer_Suman_Senior_QA_Resume.pdf` — downloadable resume linked from the page
+## Files
+- `index.html` – main portfolio landing page
+- `playwright-framework.html` – detailed Playwright + TypeScript project page
+- `Sumer_Suman_Senior_QA_Resume.pdf` – downloadable resume
 
-## Publish free with GitHub Pages
-1. Sign in to GitHub as `sumersuman10`.
-2. Create a **public** repository named exactly `sumersuman10.github.io`.
-3. Upload the contents of this folder (`index.html`, `Sumer_Suman_Senior_QA_Resume.pdf`, and optionally this README) to the repository root. Do not upload the outer folder as an extra nesting level.
-4. Open repository **Settings → Pages**. Under Build and deployment, choose **Deploy from a branch**, select `main` and `/(root)`, then Save.
-5. Wait for the Pages deployment to finish. Your site URL will be `https://sumersuman10.github.io/`.
+## Deploy / update on GitHub Pages
+1. Extract this folder.
+2. Upload the **contents** of this folder to the root of `sumersuman10.github.io` (not the containing folder).
+3. Commit to the `main` branch.
+4. Keep GitHub Pages configured to deploy from `main` and `/(root)`.
+5. Wait for the Pages deployment to complete.
 
-GitHub Pages is available on GitHub Free for public repositories, subject to GitHub's current terms and limits. The `github.io` subdomain avoids buying a custom domain. No hosting provider can guarantee that a free plan will remain free forever.
+Live URL: https://sumersuman10.github.io/
 
-## Before sharing
-Open the deployed website on desktop and mobile, test every link, and click Resume to confirm the PDF opens. Keep the PDF filename unchanged unless you also update the link in `index.html`.
+## Add genuine project evidence
+The landing page includes screenshot placeholders to avoid presenting fabricated screenshots or test results. Replace each placeholder with a screenshot captured from your actual work, for example:
+- GitHub repository file tree showing the real framework structure.
+- Playwright HTML report from a real test run.
+- Trace Viewer or screenshot from a genuine failure investigation.
+- Your GitHub profile/repository activity page.
+
+Store image files in an `assets/` folder and replace the corresponding `.evidence-placeholder` block in `index.html` with an `<img>` element. Add descriptive alt text and optimize images before committing.
+
+## Add LinkedIn recommendations
+Only add real recommendations after obtaining permission from the author. Include the author's name, role/company (if they agree), and a link to the public recommendation where appropriate. Do not publish invented testimonials.
+
+## Add measurable QA achievements
+The current impact section uses facts documented in the supplied resume (5.5+ years, Aro.ai and Coursefinder.ai, and UI/API/DB validation). Add metrics only when you can verify them from reports or project records, such as:
+- Number of automated tests and workflows covered.
+- Regression execution time before/after automation.
+- Defect leakage or escaped-defect trend over a defined period.
+- Automation pass rate and stability over a meaningful sample.
+- Release cycle time or manual effort saved.
+
+Record the baseline, measurement window and calculation method so the numbers are defensible in an interview.
+
+## Optional resume download analytics (GoatCounter)
+Analytics is **not enabled by default**. The resume link has a `data-goatcounter-click="resume-download"` event attribute ready for GoatCounter.
+
+To enable it:
+1. Create your own GoatCounter site at https://www.goatcounter.com/ and choose a site code.
+2. In `index.html`, find the commented GoatCounter script near the bottom.
+3. Replace `YOUR-SITE` with your GoatCounter site code and uncomment the script tag.
+4. Commit and redeploy. Resume download clicks will appear as the `resume-download` event in your GoatCounter dashboard.
+5. Review the analytics provider's current privacy and cookie documentation and disclose analytics in a short privacy note if required for your use.
+
+Do not add credentials, API keys or private tokens to this public repository. Analytics is optional and can be omitted entirely.
+
+## Accuracy and privacy
+- The AI case study distinguishes hands-on testing described in the resume from additional evaluation dimensions to build and evidence (such as formal hallucination checks and prompt consistency testing).
+- Screenshot and testimonial areas are clearly marked until genuine materials are available.
+- The mobile number is publicly displayed as requested. Consider that public exposure may lead to unsolicited calls or messages.
