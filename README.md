@@ -1,56 +1,77 @@
-# Sumer Suman – Senior QA Engineer Portfolio
+# Sumer Suman — Portfolio + Decap CMS
 
-A static, responsive portfolio designed for GitHub Pages.
+This package upgrades the GitHub Pages portfolio with a browser-based content editor.
 
-## Files
-- `index.html` – main portfolio landing page
-- `playwright-framework.html` – detailed Playwright + TypeScript project page
-- `Sumer_Suman_Senior_QA_Resume.pdf` – downloadable resume
+## What is included
 
-## Deploy / update on GitHub Pages
-1. Extract this folder.
-2. Upload the **contents** of this folder to the root of `sumersuman10.github.io` (not the containing folder).
-3. Commit to the `main` branch.
-4. Keep GitHub Pages configured to deploy from `main` and `/(root)`.
-5. Wait for the Pages deployment to complete.
+- `index.html` — existing dark glassmorphism portfolio design, now rendered from editable YAML content.
+- `admin/index.html` — Decap CMS admin application.
+- `admin/config.yml` — GitHub backend and content editor configuration.
+- `data/portfolio.yml` — single source of editable portfolio content.
+- `uploads/` — CMS media folder, including the current resume PDF.
+- `playwright-framework.html` — dedicated Playwright project page.
+- `cloudflare-worker/README.md` — secure GitHub OAuth proxy setup.
 
-Live URL: https://sumersuman10.github.io/
+## Deploy to the existing GitHub Pages repository
 
-## Add genuine project evidence
-The landing page includes screenshot placeholders to avoid presenting fabricated screenshots or test results. Replace each placeholder with a screenshot captured from your actual work, for example:
-- GitHub repository file tree showing the real framework structure.
-- Playwright HTML report from a real test run.
-- Trace Viewer or screenshot from a genuine failure investigation.
-- Your GitHub profile/repository activity page.
+Repository: `https://github.com/sumersuman10/sumersuman10.github.io`
 
-Store image files in an `assets/` folder and replace the corresponding `.evidence-placeholder` block in `index.html` with an `<img>` element. Add descriptive alt text and optimize images before committing.
+1. Extract this ZIP.
+2. Upload the **contents** of the extracted folder to the root of the existing repository.
+3. Allow replacement of `index.html`, `README.md`, and the root resume PDF if prompted. Add the new `admin/`, `data/`, `uploads/`, and `cloudflare-worker/` folders. Keep `playwright-framework.html`.
+4. Commit directly to `main`.
+5. Keep GitHub Pages configured to deploy from `main` and `/(root)`.
 
-## Add LinkedIn recommendations
-Only add real recommendations after obtaining permission from the author. Include the author's name, role/company (if they agree), and a link to the public recommendation where appropriate. Do not publish invented testimonials.
+The public site can render from `data/portfolio.yml` as soon as those files deploy. The CMS login will remain unconfigured until you complete the OAuth steps below.
 
-## Add measurable QA achievements
-The current impact section uses facts documented in the supplied resume (5.5+ years, Aro.ai and Coursefinder.ai, and UI/API/DB validation). Add metrics only when you can verify them from reports or project records, such as:
-- Number of automated tests and workflows covered.
-- Regression execution time before/after automation.
-- Defect leakage or escaped-defect trend over a defined period.
-- Automation pass rate and stability over a meaningful sample.
-- Release cycle time or manual effort saved.
+## Enable the private editing workflow (one-time setup)
 
-Record the baseline, measurement window and calculation method so the numbers are defensible in an interview.
+Decap CMS needs a server-side OAuth callback for GitHub. A static GitHub Pages site cannot safely hold a GitHub OAuth client secret. This package therefore uses a Cloudflare Worker OAuth proxy, following the integration path documented by Decap CMS.
 
-## Optional resume download analytics (GoatCounter)
-Analytics is **not enabled by default**. The resume link has a `data-goatcounter-click="resume-download"` event attribute ready for GoatCounter.
+1. Follow `cloudflare-worker/README.md` to create a GitHub OAuth App and deploy the Cloudflare Worker using the official community template.
+2. Add the OAuth Client ID and Client Secret to Cloudflare Worker **Secrets** using the names required by the template (`GITHUB_OAUTH_ID`, `GITHUB_OAUTH_SECRET`). Never put these in this repository.
+3. Replace the placeholder `base_url` in `admin/config.yml` with your actual Worker URL and commit the change.
+4. Wait for GitHub Pages deployment.
+5. Open `https://sumersuman10.github.io/admin/` and sign in with the GitHub account that has write permission to this repository.
 
-To enable it:
-1. Create your own GoatCounter site at https://www.goatcounter.com/ and choose a site code.
-2. In `index.html`, find the commented GoatCounter script near the bottom.
-3. Replace `YOUR-SITE` with your GoatCounter site code and uncomment the script tag.
-4. Commit and redeploy. Resume download clicks will appear as the `resume-download` event in your GoatCounter dashboard.
-5. Review the analytics provider's current privacy and cookie documentation and disclose analytics in a short privacy note if required for your use.
+The admin route is visible, but unauthenticated visitors cannot save changes. GitHub repository permissions determine who can edit. Keep write access limited to your own account/trusted collaborators.
 
-Do not add credentials, API keys or private tokens to this public repository. Analytics is optional and can be omitted entirely.
+## Editing content
 
-## Accuracy and privacy
-- The AI case study distinguishes hands-on testing described in the resume from additional evaluation dimensions to build and evidence (such as formal hallucination checks and prompt consistency testing).
-- Screenshot and testimonial areas are clearly marked until genuine materials are available.
-- The mobile number is publicly displayed as requested. Consider that public exposure may lead to unsolicited calls or messages.
+After authentication, edit the `Portfolio Content` → `Website Content` file. You can update:
+
+- Profile, headline, introduction and contact links
+- Resume PDF (upload a new PDF through the media picker)
+- QA achievements
+- Featured projects and technology tags
+- AI testing case studies and evidence/status notes
+- Work experience and skills
+- Certifications and education
+- LinkedIn recommendations
+- Project screenshots and source links
+
+Saving uses Decap's simple publishing mode: changes are committed directly to `main`. GitHub Pages deploys the new content automatically. Allow a few minutes for the public site to refresh.
+
+## LinkedIn recommendations
+
+LinkedIn recommendations are not automatically fetched. Add them manually in the CMS with the author's name, relationship/title, exact recommendation text and the LinkedIn source URL. Confirm permission to republish before enabling `Permission to republish confirmed`. Only recommendations with that checkbox enabled appear publicly.
+
+## Security notes
+
+- No GitHub token or OAuth secret belongs in `index.html`, `admin/config.yml`, or any public file.
+- The OAuth Client Secret and Cloudflare API token must be stored as Cloudflare Worker Secrets.
+- `/admin/` is not a secret URL; authentication and GitHub write permissions protect editing.
+- Enable two-factor authentication on GitHub and avoid granting repository write access to anyone who should not edit your portfolio.
+
+## Local preview (optional)
+
+The public page loads `data/portfolio.yml` with `js-yaml` from a CDN. For local testing, run a static server from this folder, for example `python -m http.server 8000`, then open `http://localhost:8000/`. The live CMS uses GitHub OAuth; do not expose a local Decap proxy on a public network.
+
+## References
+
+- Decap CMS GitHub OAuth proxy guide: https://decapcms.org/docs/backends-overview/#using-github-with-an-oauth-proxy
+- Decap CMS GitHub backend: https://decapcms.org/docs/github-backend/
+- Decap CMS file and collection configuration: https://decapcms.org/docs/configure-decap-cms/
+- Cloudflare Worker OAuth proxy template: https://github.com/sterlingwes/decap-proxy
+
+Free-tier availability and limits are controlled by GitHub and Cloudflare and may change. No provider can guarantee a free service for the lifetime of the website.

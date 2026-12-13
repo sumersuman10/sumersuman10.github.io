@@ -1,0 +1,142 @@
+profile:
+  greeting: Hello Recruiters!
+  eyebrow: Quality Engineering · AI Product Testing
+  name: Sumer Suman
+  headline: Senior QA Engineer · AI-Focused Products · Automation
+  summary: I am a Senior QA Engineer with 5.5+ years of experience delivering end-to-end quality across SaaS, enterprise and AI-focused products. My work spans manual and functional testing, Playwright + TypeScript automation, API validation and database testing. I currently help validate AI-driven and conversational workflows while building maintainable automation that supports reliable releases.
+  email: sumer.suman10@gmail.com
+  mobile_display: +91 87931 96244
+  mobile_tel: '+918793196244'
+  linkedin: https://www.linkedin.com/in/sumer-s-749ba0240/
+  github: https://github.com/sumersuman10
+  resume: /uploads/Sumer_Suman_Senior_QA_Resume.pdf
+  project_url: https://github.com/sumersuman10/playwright-typescript-automation-framework/
+  playwright_page: /playwright-framework.html
+achievements:
+- metric: 5.5+ years
+  description: Quality engineering across SaaS, enterprise software and AI-focused products.
+- metric: 2 AI products
+  description: QA ownership and workflow validation for Aro.ai and Coursefinder.ai.
+- metric: UI → API → DB
+  description: Validation across application layers using Playwright, API checks and SQL.
+projects:
+- title: Playwright + TypeScript Automation Framework
+  description: Built a maintainable automation framework using Page Object Model, reusable page objects and utilities, test data, assertions, parallel execution and Playwright reporting.
+  url: https://github.com/sumersuman10/playwright-typescript-automation-framework/
+  tags:
+  - Playwright
+  - TypeScript
+  - POM
+  - Data-driven testing
+  - HTML reporting
+- title: AI Product Quality Testing
+  description: Quality validation for AI-enabled product experiences, including conversational and agentic workflow behaviour, varied inputs, edge cases, response relevance and regression.
+  url: '#ai-case-study'
+  tags:
+  - AI Testing
+  - Conversational AI
+  - Agentic Workflows
+- title: API Testing & Validation
+  description: API-focused testing covering request and response validation, authentication, negative scenarios, data integrity and integration behaviour.
+  url: '#experience'
+  tags:
+  - Playwright API
+  - Postman
+  - REST
+  - JSON
+- title: Enterprise QA – Property Technology
+  description: Functional, integration and regression testing experience across enterprise property-management workflows and release cycles.
+  url: '#experience'
+  tags:
+  - Functional QA
+  - Regression
+  - Database Validation
+ai_case_studies:
+- title: Conversational workflow validation
+  description: Validate varied user inputs, edge cases, response relevance, consistency, workflow behaviour and regression of AI-driven features.
+  status: Hands-on experience described in my professional background.
+  tags:
+  - Conversational AI
+  - Edge Cases
+  - Regression
+- title: Agentic workflow validation
+  description: Check multi-step product workflows against expected paths, including incomplete or ambiguous inputs and reliable workflow outcomes.
+  status: Hands-on experience described in my professional background.
+  tags:
+  - Agentic Workflows
+  - Functional QA
+  - Reliability
+- title: Prompt variation & consistency
+  description: Compare equivalent prompts, rephrased requests and boundary inputs for stable, relevant responses. Document test inputs, expected behaviour and observed output.
+  status: Recommended case-study dimension to demonstrate with a documented test run.
+  tags:
+  - Prompt Variations
+  - Consistency
+  - Evaluation
+- title: Hallucination & factuality checks
+  description: Challenge unsupported assumptions, missing context and factual claims; record expected versus observed behaviour and supporting evidence.
+  status: Recommended case-study dimension to demonstrate with a documented test run.
+  tags:
+  - Hallucination Checks
+  - Factuality
+  - Evidence
+experience:
+- role: Senior QA Engineer
+  company: KC Overseas Education Pvt. Ltd.
+  dates: May 2025 – Present · AI-focused EdTech products
+  description: Own end-to-end QA for Aro.ai and Coursefinder.ai, including functional and regression testing, Playwright + TypeScript UI automation, API validation, SQL database checks and conversational/agentic workflow testing.
+- role: Software Analyst – QA
+  company: Yardi Software India Pvt. Ltd.
+  dates: July 2022 – May 2025 · Enterprise property-management software
+  description: Tested enterprise property-management workflows across functional, integration, regression and release cycles; validated UI behaviour, backend data and integrations.
+- role: QA Engineer
+  company: GYL Digital Solutions Pvt. Ltd.
+  dates: December 2020 – June 2022
+  description: Executed functional, regression, integration, smoke and sanity testing for web applications; created test scenarios, tracked defects and supported production releases.
+skills:
+- Manual & Functional Testing
+- Playwright
+- TypeScript
+- JavaScript
+- API Testing
+- Regression Testing
+- Exploratory Testing
+- AI Product Testing
+- SQL / Database Validation
+- Page Object Model
+- Postman
+- Selenium
+- Git & GitHub
+- JMeter
+- BrowserStack
+- ISTQB CTFL
+certifications:
+- name: ISTQB Certified Tester – Foundation Level (CTFL)
+  issuer: International Software Testing Qualifications Board
+  status: Certified
+education:
+- name: B.Tech – Production Engineering
+  institution: Bharati Vidyapeeth, Pune
+  detail: First Class with Distinction
+recommendations: []
+evidence:
+- title: Automation framework structure
+  description: Upload a genuine screenshot of the repository file tree showing page objects, tests, test data, configuration and utilities.
+  image: ''
+  image_alt: Playwright framework repository structure
+  source_url: https://github.com/sumersuman10/playwright-typescript-automation-framework/
+- title: Playwright execution report
+  description: Upload a genuine Playwright HTML report screenshot from an actual test run.
+  image: ''
+  image_alt: Playwright test execution report
+  source_url: https://github.com/sumersuman10/playwright-typescript-automation-framework/
+- title: Trace and failure debugging
+  description: Upload a genuine Trace Viewer or failure-analysis screenshot with sensitive application data removed.
+  image: ''
+  image_alt: Playwright trace viewer evidence
+  source_url: https://playwright.dev/docs/trace-viewer
+- title: GitHub repository activity
+  description: Add a current screenshot from your own GitHub repository or profile. Do not publish invented contribution or test counts.
+  image: ''
+  image_alt: GitHub repository activity
+  source_url: https://github.com/sumersuman10

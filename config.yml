@@ -1,0 +1,110 @@
+backend:
+  name: github
+  repo: sumersuman10/sumersuman10.github.io
+  branch: main
+  # Replace this with the HTTPS URL of your deployed Cloudflare Worker.
+  # Example format: https://sumer-decap-oauth.YOUR-ACCOUNT.workers.dev
+  base_url: https://REPLACE-WITH-YOUR-WORKER-URL
+  auth_endpoint: /auth
+
+site_url: https://sumersuman10.github.io
+display_url: https://sumersuman10.github.io
+logo_url: https://sumersuman10.github.io/favicon.svg
+locale: en
+publish_mode: simple
+media_folder: uploads
+public_folder: /uploads
+
+collections:
+  - name: portfolio
+    label: Portfolio Content
+    files:
+      - name: content
+        label: Website Content
+        file: data/portfolio.yml
+        fields:
+          - label: Profile & Contact
+            name: profile
+            widget: object
+            fields:
+              - { label: Greeting badge, name: greeting, widget: string }
+              - { label: Eyebrow, name: eyebrow, widget: string }
+              - { label: Name, name: name, widget: string }
+              - { label: Headline, name: headline, widget: string }
+              - { label: Introduction, name: summary, widget: text }
+              - { label: Email, name: email, widget: string }
+              - { label: Mobile display, name: mobile_display, widget: string }
+              - { label: Mobile tel link, name: mobile_tel, widget: string }
+              - { label: LinkedIn URL, name: linkedin, widget: string }
+              - { label: GitHub URL, name: github, widget: string }
+              - { label: Resume PDF, name: resume, widget: file, allow_multiple: false }
+              - { label: Featured GitHub project URL, name: project_url, widget: string }
+              - { label: Detailed Playwright page URL, name: playwright_page, widget: string }
+          - label: QA Achievements
+            name: achievements
+            widget: list
+            fields:
+              - { label: Metric or highlight, name: metric, widget: string }
+              - { label: Explanation, name: description, widget: text }
+          - label: Featured Projects
+            name: projects
+            widget: list
+            fields:
+              - { label: Project title, name: title, widget: string }
+              - { label: Description, name: description, widget: text }
+              - { label: Project URL, name: url, widget: string }
+              - { label: Technology tags, name: tags, widget: list, field: { label: Tag, name: tag, widget: string } }
+          - label: AI Testing Case Studies
+            name: ai_case_studies
+            widget: list
+            fields:
+              - { label: Case study title, name: title, widget: string }
+              - { label: Description, name: description, widget: text }
+              - { label: Evidence/status note, name: status, widget: string }
+              - { label: Tags, name: tags, widget: list, field: { label: Tag, name: tag, widget: string } }
+          - label: Professional Experience
+            name: experience
+            widget: list
+            fields:
+              - { label: Role, name: role, widget: string }
+              - { label: Company, name: company, widget: string }
+              - { label: Dates and domain, name: dates, widget: string }
+              - { label: Responsibilities and scope, name: description, widget: text }
+          - label: Technical Skills
+            name: skills
+            widget: list
+            field: { label: Skill, name: skill, widget: string }
+          - label: Certifications
+            name: certifications
+            widget: list
+            fields:
+              - { label: Certification, name: name, widget: string }
+              - { label: Issuer, name: issuer, widget: string }
+              - { label: Status, name: status, widget: string }
+          - label: Education
+            name: education
+            widget: list
+            fields:
+              - { label: Degree, name: name, widget: string }
+              - { label: Institution, name: institution, widget: string }
+              - { label: Additional detail, name: detail, widget: string, required: false }
+          - label: LinkedIn Recommendations
+            name: recommendations
+            widget: list
+            required: false
+            fields:
+              - { label: Author name, name: name, widget: string }
+              - { label: Author role / relationship, name: role, widget: string }
+              - { label: Recommendation text, name: quote, widget: text }
+              - { label: LinkedIn profile or recommendation URL, name: linkedin_url, widget: string }
+              - { label: Date received, name: date, widget: string, required: false }
+              - { label: Permission to republish confirmed, name: permission_confirmed, widget: boolean, default: false }
+          - label: Project Evidence & Screenshots
+            name: evidence
+            widget: list
+            fields:
+              - { label: Evidence title, name: title, widget: string }
+              - { label: Description, name: description, widget: text }
+              - { label: Screenshot, name: image, widget: image, required: false }
+              - { label: Screenshot alt text, name: image_alt, widget: string }
+              - { label: Source URL, name: source_url, widget: string, required: false }
