@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#080d1c" />
-  <meta name="description" content="Sumer Suman — Senior QA Engineer focused on AI product quality, test automation, Playwright, TypeScript and API testing." />
-  <title>Sumer Suman | Senior AI QA Engineer</title>
+  <meta name="description" id="meta-description" content="Quality engineering, AI product testing and test automation." />
+  <title id="page-title">Portfolio | Senior QA Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -20,70 +20,154 @@
     .actions{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:28px 0 45px}.action{display:flex;align-items:center;justify-content:center;gap:10px;padding:15px 12px;border:1px solid var(--line);border-radius:13px;background:rgba(255,255,255,.055);color:#edf1fa;text-decoration:none;font-weight:600;transition:.2s}.action:hover,.project:hover{transform:translateY(-3px);background:rgba(255,255,255,.095);border-color:rgba(166,203,241,.35)}.action svg{width:21px;height:21px;fill:currentColor}
     section{margin-top:38px;position:relative}h2{font:600 25px 'Space Grotesk';margin:0 0 17px;letter-spacing:-.02em}.section-note{color:var(--muted);margin:-7px 0 18px;line-height:1.6}.project-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.project{padding:22px;border:1px solid var(--line);border-radius:16px;background:var(--panel2);transition:.2s}.project h3{font:600 19px 'Space Grotesk';margin:0 0 8px}.project p{color:var(--muted);line-height:1.6;margin:0 0 17px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{font-size:12px;color:#dce6f5;background:rgba(125,160,207,.12);border:1px solid rgba(157,187,225,.15);padding:6px 9px;border-radius:7px}.timeline{display:grid;gap:13px}.role{border-left:2px solid rgba(220,119,217,.7);padding:2px 0 4px 18px}.role h3{margin:0 0 5px;font:600 18px 'Space Grotesk'}.role .meta{font-size:13px;color:#9faac0;margin-bottom:8px}.role p{margin:0;color:#c4ccda;line-height:1.6}.skill-cloud{display:flex;flex-wrap:wrap;gap:9px}.skill{border:1px solid var(--line);background:rgba(255,255,255,.045);border-radius:9px;padding:9px 12px;color:#dce3f0;font-size:14px}.cert{padding:17px 19px;border-radius:13px;background:var(--panel2);border:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:15px}.cert strong{font-weight:600}.cert small{color:var(--muted)}footer{padding:28px 0 5px;text-align:center;color:#8490a7;font-size:13px}.contact-line{color:#cbd3e1;line-height:1.7}.contact-line a{color:#9bddea;text-decoration:none}
     @media(max-width:650px){main{width:min(100% - 20px,940px);margin:20px auto}.glass{padding:25px 19px;border-radius:19px}.actions{grid-template-columns:1fr;gap:9px;margin-bottom:35px}.action{justify-content:flex-start;padding:14px 17px}.project-grid{grid-template-columns:1fr}.handle{font-size:16px}.tech-float{display:none}.cert{align-items:flex-start;flex-direction:column}}
-  </style>
+  
+    .achievement-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.achievement{padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--panel2)}.achievement strong{display:block;font:700 22px 'Space Grotesk';color:#e9a2e4;margin-bottom:6px}.achievement p{margin:0;color:var(--muted);line-height:1.5;font-size:14px}
+    .case-grid,.evidence-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.case,.evidence{padding:20px;border:1px solid var(--line);border-radius:15px;background:var(--panel2)}.case h3,.evidence h3{font:600 18px 'Space Grotesk';margin:0 0 8px}.case p,.evidence p{color:var(--muted);line-height:1.6;margin:0 0 12px}.case .status{font-size:12px;color:#9bddea;margin:0 0 12px}.evidence img{width:100%;height:auto;max-height:260px;object-fit:cover;border-radius:10px;margin:0 0 12px;border:1px solid var(--line)}.recommendation{padding:19px;border:1px solid var(--line);border-radius:14px;background:var(--panel2);margin-bottom:12px}.recommendation blockquote{margin:0 0 12px;color:#d4d9e5;line-height:1.65}.recommendation .byline{color:var(--muted);font-size:13px}.empty-state{color:var(--muted);font-size:14px}
+    @media(max-width:650px){.achievement-grid,.case-grid,.evidence-grid{grid-template-columns:1fr}}
+</style>
 </head>
 <body>
-  <div class="stars"></div><span class="tech-float t1">{ TypeScript }</span><span class="tech-float t2">API · QA</span><span class="tech-float t3">AI / LLM</span><span class="tech-float t4">⚙ Playwright</span>
+  <div class="stars"></div>
+  <span class="tech-float t1">{ TypeScript }</span><span class="tech-float t2">API · QA</span><span class="tech-float t3">AI / LLM</span><span class="tech-float t4">⚙ Playwright</span>
   <main><div class="glass">
-   <div class="hello">
-  <span>🌍</span>
-  <span id="greeting-text">Hello, world!</span>
-</div>
-    <p class="eyebrow">Quality Engineering · AI Product Testing</p>
-    <h1 class="name">Sumer Suman</h1>
-    <div class="handle">Senior QA Engineer · AI-Focused Products · Automation</div>
-    <p class="intro">I am a <strong>Senior QA Engineer</strong> with <strong>5.5+ years of experience</strong> delivering end-to-end quality across SaaS, enterprise and AI-focused products. My work spans manual and functional testing, Playwright + TypeScript automation, API validation and database testing. I currently help validate AI-driven and conversational workflows while building maintainable automation that supports reliable releases.</p>
-    <div class="actions">
-      <a class="action" href="https://www.linkedin.com/in/sumer-s-749ba0240/" target="_blank" rel="noreferrer" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.86 0 1.55-.68 1.55-1.52V3.52c0-.84-.69-1.52-1.55-1.52ZM8.1 18.3H5.15V9.02H8.1v9.28ZM6.62 7.75a1.71 1.71 0 1 1 0-3.42 1.71 1.71 0 0 1 0 3.42ZM18.86 18.3h-2.94v-4.51c0-1.08-.02-2.47-1.51-2.47-1.52 0-1.75 1.18-1.75 2.39v4.59H9.72V9.02h2.82v1.27h.04c.39-.73 1.35-1.51 2.78-1.51 2.98 0 3.53 1.96 3.53 4.51v5.01Z"/></svg>LinkedIn</a>
-      <a class="action" href="https://github.com/sumersuman10" target="_blank" rel="noreferrer" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.93.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.04-1.15 3.04-1.15.61 1.54.23 2.68.12 2.96.71.78 1.14 1.78 1.14 3 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.02.75 2.06V22c0 .29.2.63.76.52A11.1 11.1 0 0 0 12 .9Z"/></svg>GitHub</a>
-      <a class="action" href="mailto:sumer.suman10@gmail.com"><svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2Zm0 4-8 5-8-5V6l8 5 8-5v2Z"/></svg>Email</a>
-      <a class="action" href="Sumer_Suman_Senior_QA_Resume.pdf" target="_blank" rel="noreferrer"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm8 1.5V8h4.5M8 13h8v1.5H8zm0 3.5h8V18H8z"/></svg>Resume</a>
-    </div>
-    <section><h2>Featured Projects</h2><p class="section-note">A selection of quality engineering work and hands-on technical projects.</p>
-      <div class="project-grid">
-        <article class="project"><h3>Playwright + TypeScript Automation Framework</h3><p>Hands-on automation framework using Page Object Model, reusable page objects, test data, assertions, parallel execution and Playwright reporting.</p><div class="tags"><span class="tag">Playwright</span><span class="tag">TypeScript</span><span class="tag">POM</span><span class="tag">GitHub</span></div><p style="margin:16px 0 0"><a href="https://github.com/sumersuman10/playwright-typescript-automation-framework/" target="_blank" rel="noreferrer" style="color:#9bddea;text-decoration:none;font-weight:600">View source code ↗</a></p></article>
-        <article class="project"><h3>AI Product Quality Testing</h3><p>Quality validation for AI-enabled product experiences, with attention to response relevance, edge cases, consistency and user-facing reliability.</p><div class="tags"><span class="tag">AI Testing</span><span class="tag">Exploratory Testing</span><span class="tag">Test Design</span></div></article>
-        <article class="project"><h3>API Testing & Validation</h3><p>API-focused testing covering request and response validation, negative scenarios, data integrity and integration behaviour.</p><div class="tags"><span class="tag">API Testing</span><span class="tag">Postman</span><span class="tag">JSON</span></div></article>
-        <article class="project"><h3>Enterprise QA – Property Technology</h3><p>Functional and regression testing experience across property management and real-estate software workflows.</p><div class="tags"><span class="tag">Functional QA</span><span class="tag">Regression</span><span class="tag">Domain Testing</span></div></article>
-      </div>
-    </section>
-    <section><h2>Experience</h2><div class="timeline">
-      <div class="role"><h3>Senior QA Engineer · KC Overseas Education Pvt. Ltd.</h3><div class="meta">May 2025 – Present · AI-focused EdTech products</div><p>Own end-to-end QA for Aro.ai and Coursefinder.ai, including functional and regression testing, Playwright + TypeScript UI automation, API validation, SQL database checks and conversational/agentic workflow testing.</p></div>
-      <div class="role"><h3>Software Analyst – QA · Yardi Software India Pvt. Ltd.</h3><div class="meta">July 2022 – May 2025 · Enterprise property-management software</div><p>Tested enterprise property-management workflows across functional, integration, regression and release cycles; validated UI behaviour, backend data and integrations.</p></div>
-      <div class="role"><h3>QA Engineer · GYL Digital Solutions Pvt. Ltd.</h3><div class="meta">December 2020 – June 2022</div><p>Executed functional, regression, integration, smoke and sanity testing for web applications; created test scenarios, tracked defects and supported production releases.</p></div>
-    </div></section>
-    <section><h2>Technical Skills</h2><div class="skill-cloud"><span class="skill">Manual & Functional Testing</span><span class="skill">Playwright</span><span class="skill">TypeScript</span><span class="skill">JavaScript</span><span class="skill">API Testing</span><span class="skill">Regression Testing</span><span class="skill">Exploratory Testing</span><span class="skill">AI Product Testing</span><span class="skill">SQL / Database Validation</span><span class="skill">Page Object Model</span><span class="skill">Git</span><span class="skill">ISTQB</span></div></section>
-    <section><h2>Certification & Education</h2><div class="cert"><div><strong>ISTQB Certified Tester – Foundation Level (CTFL)</strong><br><small>International Software Testing Qualifications Board</small></div><span class="tag">Certified</span></div><div class="cert" style="margin-top:12px"><div><strong>B.Tech – Production Engineering</strong><br><small>Bharati Vidyapeeth, Pune · First Class with Distinction</small></div><span class="tag">Education</span></div></section>
-    <section><h2>Let's Connect</h2><p class="contact-line">Interested in AI quality engineering, test automation and building dependable products.<br>Email me at <a href="mailto:sumer.suman10@gmail.com">sumer.suman10@gmail.com</a> or connect on <a href="https://www.linkedin.com/in/sumer-s-749ba0240/" target="_blank" rel="noreferrer">LinkedIn</a> and <a href="https://github.com/sumersuman10" target="_blank" rel="noreferrer">GitHub</a>.</p></section>
-    <footer>Designed with a quality-first mindset · © <span id="year"></span> Sumer Suman</footer>
+    <header>
+      <div class="hello"><span>🌍</span><span id="greeting-text"></span></div>
+      <p class="eyebrow" id="eyebrow"></p>
+      <h1 class="name" id="profile-name"></h1>
+      <div class="handle" id="headline"></div>
+      <p class="intro" id="summary"></p>
+      <nav class="actions" id="profile-actions" aria-label="Contact and profile links"></nav>
+    </header>
+    <section id="achievements-section" hidden><h2>Highlights</h2><div class="achievement-grid" id="achievements"></div></section>
+    <section id="projects-section" hidden><h2>Featured Projects</h2><p class="section-note">A selection of quality engineering work and hands-on technical projects.</p><div class="project-grid" id="projects"></div></section>
+    <section id="ai-section" hidden><span id="ai-case-study"></span><h2>AI Testing Case Studies</h2><p class="section-note">Testing dimensions and practical quality considerations for AI-enabled workflows.</p><div class="case-grid" id="ai-case-studies"></div></section>
+    <section id="experience-section" hidden><span id="experience"></span><h2>Experience</h2><div class="timeline" id="experience"></div></section>
+    <section id="skills-section" hidden><h2>Technical Skills</h2><div class="skill-cloud" id="skills"></div></section>
+    <section id="certifications-section" hidden><h2>Certifications</h2><div id="certifications"></div></section>
+    <section id="education-section" hidden><h2>Education</h2><div id="education"></div></section>
+    <section id="recommendations-section" hidden><h2>Recommendations</h2><div id="recommendations"></div></section>
+    <section id="evidence-section" hidden><h2>Project Evidence</h2><div class="evidence-grid" id="evidence"></div></section>
+    <section id="contact-section"><h2>Let's Connect</h2><p class="contact-line" id="contact-intro"></p></section>
+    <footer id="footer"></footer>
   </div></main>
- <!-- YAML parser -->
-<script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
-
-<script>
-  document.getElementById('year').textContent = new Date().getFullYear();
-
-  async function loadPortfolioContent() {
-    try {
-      const response = await fetch('/data/portfolio.yml', {
-        cache: 'no-store'
-      });
-
-      if (!response.ok) {
-        throw new Error('Unable to load portfolio.yml');
+  <script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+  <script>
+  (() => {
+    const $ = (id) => document.getElementById(id);
+    const text = (value) => value == null ? '' : String(value);
+    const list = (value) => Array.isArray(value) ? value : [];
+    const el = (tag, className, value) => {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (value !== undefined && value !== null) node.textContent = text(value);
+      return node;
+    };
+    const safeUrl = (value) => {
+      const raw = text(value).trim();
+      if (!raw) return '';
+      try {
+        if (/^(https?:|mailto:|tel:)/i.test(raw)) return raw;
+        if (raw.startsWith('/') || raw.startsWith('#')) return raw;
+      } catch (_) {}
+      return '';
+    };
+    const link = (href, label, className='') => {
+      const a = el('a', className, label);
+      const safe = safeUrl(href);
+      if (safe) a.href = safe;
+      if (/^https?:/i.test(safe)) { a.target='_blank'; a.rel='noopener noreferrer'; }
+      return a;
+    };
+    const show = (sectionId, hasItems) => { $(sectionId).hidden = !hasItems; };
+    const addTags = (parent, tags, className='tags') => {
+      const wrap = el('div', className);
+      list(tags).forEach(tag => wrap.appendChild(el('span','tag',tag)));
+      parent.appendChild(wrap);
+    };
+    const renderActions = (p) => {
+      const target = $('profile-actions'); target.replaceChildren();
+      const entries = [
+        [p.linkedin,'LinkedIn','linkedin'], [p.github,'GitHub','github'],
+        [p.email ? 'mailto:'+p.email : '', 'Email','email'],
+        [p.resume,'Resume','resume'], [p.mobile_tel ? 'tel:'+p.mobile_tel.replace(/^tel:/,'') : '',p.mobile_display || 'Mobile','mobile'],
+        [p.project_url,'Featured project','project'], [p.playwright_page,'Playwright details','details']
+      ];
+      entries.filter(x=>safeUrl(x[0])).forEach(([href,label])=>target.appendChild(link(href,label,'action')));
+    };
+    const renderAchievements = (items) => {
+      const target=$('achievements'); target.replaceChildren();
+      list(items).forEach(item=>{const card=el('article','achievement');card.append(el('strong','',item.metric),el('p','',item.description));target.appendChild(card);});
+      show('achievements-section',list(items).length>0);
+    };
+    const renderProjects = (items) => {
+      const target=$('projects'); target.replaceChildren();
+      list(items).forEach(item=>{
+        const card=el('article','project'); card.append(el('h3','',item.title),el('p','',item.description)); addTags(card,item.tags);
+        const href=safeUrl(item.url); if(href){const p=el('p');p.style.margin='16px 0 0';const a=link(href,'View project ↗');a.style.color='#9bddea';a.style.textDecoration='none';a.style.fontWeight='600';p.appendChild(a);card.appendChild(p);}
+        target.appendChild(card);
+      }); show('projects-section',list(items).length>0);
+    };
+    const renderCases = (items) => {
+      const target=$('ai-case-studies');target.replaceChildren();
+      list(items).forEach(item=>{const card=el('article','case');card.append(el('h3','',item.title));if(item.status)card.append(el('p','status',item.status));card.append(el('p','',item.description));addTags(card,item.tags);target.appendChild(card);});
+      show('ai-section',list(items).length>0);
+    };
+    const renderExperience = (items) => {
+      const target=$('experience');target.replaceChildren();
+      list(items).forEach(item=>{const card=el('article','role');card.append(el('h3','', [item.role,item.company].filter(Boolean).join(' · ')),el('div','meta',item.dates),el('p','',item.description));target.appendChild(card);});
+      show('experience-section',list(items).length>0);
+    };
+    const renderSkills = (items) => {const target=$('skills');target.replaceChildren();list(items).forEach(item=>target.appendChild(el('span','skill',item)));show('skills-section',list(items).length>0);};
+    const renderCertifications = (items) => {
+      const target=$('certifications');target.replaceChildren();
+      list(items).forEach(item=>{const card=el('div','cert');const left=el('div');left.append(el('strong','',item.name),el('br'));left.appendChild(el('small','',item.issuer));card.append(left,el('span','tag',item.status));target.appendChild(card);});
+      show('certifications-section',list(items).length>0);
+    };
+    const renderEducation = (items) => {
+      const target=$('education');target.replaceChildren();
+      list(items).forEach(item=>{const card=el('div','cert');const left=el('div');left.append(el('strong','',item.name),el('br'),el('small','',item.institution));card.append(left,el('span','tag',item.detail));target.appendChild(card);});
+      show('education-section',list(items).length>0);
+    };
+    const renderRecommendations = (items) => {
+      const target=$('recommendations');target.replaceChildren();
+      const approved=list(items).filter(item=>item.permission_confirmed===true && item.quote);
+      approved.forEach(item=>{const card=el('article','recommendation');card.appendChild(el('blockquote','',item.quote));const by=el('div','byline',[item.name,item.role,item.date].filter(Boolean).join(' · '));if(item.linkedin_url)by.append(' · ',link(item.linkedin_url,'LinkedIn'));card.appendChild(by);target.appendChild(card);});
+      show('recommendations-section',approved.length>0);
+    };
+    const renderEvidence = (items) => {
+      const target=$('evidence');target.replaceChildren();
+      list(items).forEach(item=>{const card=el('article','evidence');card.appendChild(el('h3','',item.title));if(item.image && safeUrl(item.image)){const img=document.createElement('img');img.src=safeUrl(item.image);img.alt=text(item.image_alt || item.title);img.loading='lazy';card.appendChild(img);}card.appendChild(el('p','',item.description));if(item.source_url)card.appendChild(link(item.source_url,'View source ↗'));target.appendChild(card);});
+      show('evidence-section',list(items).length>0);
+    };
+    async function loadPortfolio() {
+      try {
+        const response=await fetch('/data/portfolio.yml',{cache:'no-store'});
+        if(!response.ok) throw new Error('Could not load /data/portfolio.yml ('+response.status+')');
+        const data=jsyaml.load(await response.text()) || {}; const p=data.profile || {};
+        $('greeting-text').textContent=text(p.greeting || 'Hello Recruiters!');
+        $('eyebrow').textContent=text(p.eyebrow); $('profile-name').textContent=text(p.name);
+        $('headline').textContent=text(p.headline); $('summary').textContent=text(p.summary);
+        $('meta-description').content=text(p.summary || 'Portfolio of '+text(p.name));
+        $('page-title').textContent=text(p.name)+' | '+text(p.headline || 'Portfolio');
+        renderActions(p); renderAchievements(data.achievements); renderProjects(data.projects);
+        renderCases(data.ai_case_studies); renderExperience(data.experience); renderSkills(data.skills);
+        renderCertifications(data.certifications); renderEducation(data.education);
+        renderRecommendations(data.recommendations); renderEvidence(data.evidence);
+        $('contact-intro').textContent=text(p.contact_intro || 'Interested in AI quality engineering, test automation and building dependable products. ');
+        const contact=$('contact-intro');
+        if(p.email){contact.append(' Email: ',link('mailto:'+p.email,p.email));}
+        if(p.mobile_display && p.mobile_tel){contact.append(' · Phone: ',link('tel:'+p.mobile_tel,p.mobile_display));}
+        if(p.linkedin){contact.append(' · ',link(p.linkedin,'LinkedIn'));}
+        if(p.github){contact.append(' · ',link(p.github,'GitHub'));}
+        $('footer').textContent=text(p.footer_text || 'Designed with a quality-first mindset')+' · © '+new Date().getFullYear()+' '+text(p.name);
+      } catch(error) {
+        console.error('Portfolio content could not be rendered:',error);
+        const note=el('p','empty-state','Portfolio content could not be loaded. Please refresh later.');
+        $('contact-section').appendChild(note);
       }
-
-      const yamlText = await response.text();
-      const portfolio = jsyaml.load(yamlText);
-
-      document.getElementById('greeting-text').textContent =
-        portfolio.profile.greeting || 'Hello, world!';
-
-    } catch (error) {
-      console.error('Portfolio loading error:', error);
     }
-  }
-
-  loadPortfolioContent();
-</script>
-</body></html>
+    loadPortfolio();
+  })();
+  </script>
+</body>
+</html>
