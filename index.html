@@ -25,7 +25,10 @@
 <body>
   <div class="stars"></div><span class="tech-float t1">{ TypeScript }</span><span class="tech-float t2">API · QA</span><span class="tech-float t3">AI / LLM</span><span class="tech-float t4">⚙ Playwright</span>
   <main><div class="glass">
-    <div class="hello"><span>🌍</span> Hello, world!</div>
+   <div class="hello">
+  <span>🌍</span>
+  <span id="greeting-text">Hello, world!</span>
+</div>
     <p class="eyebrow">Quality Engineering · AI Product Testing</p>
     <h1 class="name">Sumer Suman</h1>
     <div class="handle">Senior QA Engineer · AI-Focused Products · Automation</div>
@@ -54,5 +57,33 @@
     <section><h2>Let's Connect</h2><p class="contact-line">Interested in AI quality engineering, test automation and building dependable products.<br>Email me at <a href="mailto:sumer.suman10@gmail.com">sumer.suman10@gmail.com</a> or connect on <a href="https://www.linkedin.com/in/sumer-s-749ba0240/" target="_blank" rel="noreferrer">LinkedIn</a> and <a href="https://github.com/sumersuman10" target="_blank" rel="noreferrer">GitHub</a>.</p></section>
     <footer>Designed with a quality-first mindset · © <span id="year"></span> Sumer Suman</footer>
   </div></main>
-  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+ <!-- YAML parser -->
+<script src="https://cdn.jsdelivr.net/npm/js-yaml@4.1.0/dist/js-yaml.min.js"></script>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  async function loadPortfolioContent() {
+    try {
+      const response = await fetch('/data/portfolio.yml', {
+        cache: 'no-store'
+      });
+
+      if (!response.ok) {
+        throw new Error('Unable to load portfolio.yml');
+      }
+
+      const yamlText = await response.text();
+      const portfolio = jsyaml.load(yamlText);
+
+      document.getElementById('greeting-text').textContent =
+        portfolio.profile.greeting || 'Hello, world!';
+
+    } catch (error) {
+      console.error('Portfolio loading error:', error);
+    }
+  }
+
+  loadPortfolioContent();
+</script>
 </body></html>
